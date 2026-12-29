@@ -7,9 +7,11 @@ authors:
     given-names: Steven Joseph
 version: "1.0.0"
 date-released: "2026-12-29"
-license: CC-BY-4.0
+license:
+  - CC-BY-4.0
+  - MIT
 repository-code: "https://github.com/stevej52/qubit-code-table-existence-bounds"
-abstract: "For every cell (n,k) of the table of best-known qubit stabilizer codes at codetables.de with n up to 256, the largest d for which a finite, exact evaluation of the counting argument of C. Yuan and R. Zhu (arXiv:2611.16447, Section 4) proves that a pure [[n,k,>=d]] code exists. Existence only: no matrices. Main list: 2,091 cells with k >= 1 where the table (as listed on 4 November 2026) gives an explicit construction and the bound proves existence one or two above it; 14,268 further cells above the table's Gilbert-Varshamov entries; 140 k = 0 cells kept apart. The strongest column uses an additional counting step that is not in the paper; its proof is included. An independent check by a second program confirmed every listed cell. The work was done almost entirely by AI systems (Anthropic's Claude, OpenAI's Codex) under the publisher's direction."
+abstract: "For every cell (n,k) of the table of best-known qubit stabilizer codes at codetables.de (Markus Grassl) with n up to 256, the largest d proved by the bounds evaluated here that a qubit stabilizer code [[n,k,>=d]] exists: the published finite existence bounds (Feng-Ma 2004, Ketkar-Klappenecker-Kumar-Sarvepalli 2006 Lemma 30, Jin-Xing 2011, Yuan-Zhu arXiv:2601.18590 Theorem A.1), carried by Calderbank-Rains-Shor-Sloane 1998 Theorem 6, and a finite, exact evaluation of the counting argument of C. Yuan and R. Zhu (arXiv:2611.16447, Section 4). Existence only: no matrices. Main list: 1,677 cells with k >= 1 where the table (as listed on 4 November 2026) gives an explicit construction and our bound proves a pure code one or two above it and above every published bound evaluated; 11,173 further such cells above the table's Gilbert-Varshamov entries. At 3,509 further cells Feng and Ma's 2004 bound already gives our value; they are credited to it, as are 227 other cells where a published bound lies above the table (all 140 cells with k = 0, by Yuan-Zhu Theorem A.1). Of 2,091 cells raised above an explicit construction against the table alone, an explicit code known to the map already reaches (840) or beats (208) the proven d at 1,048. The strongest column uses an additional counting step that is not in the paper; its proof is included. An independent check by a second program confirmed every listed cell with k >= 1 of our own columns (it did not include the published bounds). No claim of publication priority is made. The work was done almost entirely by AI systems (Anthropic's Claude, OpenAI's Codex) under the publisher's direction."
 references:
   - type: article
     title: "A Theta(n)-Multiplicative Improvement of the Gilbert-Varshamov Bound for Linear and Quantum Codes"
@@ -22,6 +24,50 @@ references:
     identifiers:
       - type: other
         value: "arXiv:2611.16447"
+  - type: article
+    title: "Improvement of the Gilbert-Varshamov bound for linear codes and quantum codes"
+    authors:
+      - family-names: Yuan
+        given-names: Chen
+      - family-names: Zhu
+        given-names: Ruiqi
+    year: 2026
+    identifiers:
+      - type: other
+        value: "arXiv:2601.18590"
+  - type: article
+    title: "A finite Gilbert-Varshamov bound for pure stabilizer quantum codes"
+    authors:
+      - family-names: Feng
+        given-names: "K."
+      - family-names: Ma
+        given-names: "Z."
+    year: 2004
+    journal: "IEEE Transactions on Information Theory"
+    volume: 50
+  - type: article
+    title: "Nonbinary stabilizer codes over finite fields"
+    authors:
+      - family-names: Ketkar
+        given-names: Avanti
+      - family-names: Klappenecker
+        given-names: Andreas
+      - family-names: Kumar
+        given-names: Santosh
+      - family-names: Sarvepalli
+        given-names: Pradeep Kiran
+    year: 2006
+    journal: "IEEE Transactions on Information Theory"
+    volume: 52
+    identifiers:
+      - type: other
+        value: "arXiv:quant-ph/0508070"
+  - type: database
+    title: "Bounds on the minimum distance of quantum codes (codetables.de)"
+    authors:
+      - family-names: Grassl
+        given-names: Markus
+    url: "https://www.codetables.de/"
 keywords:
   - quantum error correction
   - stabilizer codes

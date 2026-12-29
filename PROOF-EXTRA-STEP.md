@@ -4,15 +4,21 @@ This step is **not in the paper** of C. Yuan and R. Zhu (arXiv:2611.16447). It w
 OpenAI's Codex, checked by Anthropic's Claude (Opus 5.5) with an exact count, and implemented again by Codex from a
 written description in the independent check (`independent-check/MATCHED-PROOF.md`). Notation as in `README.md`:
 `m = n - k - 1`, `B` the set of Pauli strings (vectors of `F_2^{2n}`) of symplectic weight at most `d - 1` including
-0, `V = |B|`, and for `x` of weight `w`, `F_w = sum_{v in B} (-1)^{<x,v>}` (it depends only on `w`).
+0, `V = |B|`, and for `x` of weight `w`, `F_w = sum_{v in B} (-1)^{<x,v>}` (it depends only on `w`). `C` is a
+**uniformly** random isotropic `m`-dimensional subspace.
+
+Terms. A **witness** is an ordered tuple `(x_1, ..., x_t)` of nonzero short vectors in `C^perp` whose first `t - 1`
+classes are independent modulo `C` and whose sum `c` lies in `C`. An **eligible tuple** is one with `<x_i, c> = 0` for
+all `i`. Only eligible tuples can be witnesses when `c != 0` (below).
 
 ## Where it enters
 
 In the proof of Lemma 4.11 a failure is a minimal dependent set of `t >= 3` short classes, with short representatives
 `x_1, ..., x_t` whose sum `c` lies in the random isotropic space `C`. If `c != 0`, the proof of Lemma 4.8 begins: "If
 <c, v_i>_S != 0 for some i, then c is not in C as v_i is in the dual of C. In this case, the probability is zero." So
-only tuples whose sum `c` is symplectically orthogonal to every member can contribute. Mode A counts all `(2V)^t`
-tuples here; the tight column counts only the orthogonal ones, through the bound below.
+only tuples whose sum `c` is symplectically orthogonal to every member can contribute. Mode A counts all `V^t` tuples
+with the paper's closed form `2^{-mt-2(n-m)+t}`; the tight column counts only the eligible ones, through the bound
+below.
 
 ## The bound
 
@@ -43,12 +49,19 @@ There are `2^t - 2` such subsets, so
 
 ## How it is used
 
+**Range of `t`.** A product below with any exponent `<= 0` is taken as 0. Equivalently, only `t <= 2(k+1)+1` is
+summed: a minimal dependent set in the `2(k+1)`-dimensional space `C^perp/C` has at most `2(k+1)+1` members. (The
+programs do this: `lemma47_exact` returns 0 when an exponent is `<= 0`, and the independent check stops at
+`t <= 2(k+1)+1`.)
+
 In the case `c != 0` the probability that a given eligible tuple is a witness is at most
 `Pr[c in C] * (conditional Lemma 4.7 product in the quotient c^perp/<c>)`, i.e.
-`(2^m - 1)/(2^{2n} - 1) * prod_{i<m-1} (2^{2n-2-2i-(t-1)} - 1)/(2^{2n-2-2i} - 1)`. The tight column multiplies this
-by `T_t / 2^t` and divides by `t!`. The case `c = 0` keeps the exact Lemma 4.7 product times the exact count `N_t`
-of `t`-tuples in `B` with sum 0, `N_t = 4^{-n} sum_w c_w F_w^t`. The short-check term and the Markov term use their
-exact values `(V-1)(2^m-1)/(2^{2n}-1)` and `(V-1)(2^{2n-m}-1)/((2^{2n}-1)(L+1))`. Existence is proved when the sum,
+`(2^m - 1)/(2^{2n} - 1) * prod_{i<m-1} (2^{2n-2-2i-(t-1)} - 1)/(2^{2n-2-2i} - 1)`. The Lemma 4.7 and 4.8 products are
+products of per-step upper bounds from the proofs, not exact probabilities. The tight column multiplies this by
+`T_t / 2^t` and divides by `t!`. The case `c = 0` keeps the Lemma 4.7 product of the proof times the exact count `N_t`
+of `t`-tuples in `B` with sum 0, `N_t = 4^{-n} sum_w c_w F_w^t`. The short-check term is the union bound
+`(V-1)(2^m-1)/(2^{2n}-1)`, and the Markov term uses the exact expected value,
+`(V-1)(2^{2n-m}-1)/((2^{2n}-1)(L+1))` (Markov for an integer variable: `Pr[Z > L] <= E[Z]/(L+1)`). Existence is proved when the sum,
 minimized over the cutoff `L`, is below 1. Code: `programs/yz_bound.py`, function `terms`, mode `XB`.
 
 ## Checks

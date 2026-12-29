@@ -1,0 +1,228 @@
+n,k,table_lower,table_upper,table_lists_construction,proven_d,proven_by,best_published_by,best_published_flag,raise_over_table,best_published_d,our_d,gv_d,yz_modeA_d,yz_tight_d
+104,4,20,35,yes,21,published bound,Feng-Ma 2004,,1,21,20,20,20,20
+117,0,21,40,yes,24,published bound,"Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,3,24,24,24,23,23
+118,0,22,40,yes,24,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,2,24,24,24,24,24
+119,0,20,41,yes,24,published bound,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,4,24,24,24,24,24
+120,0,20,42,yes,24,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,4,24,24,24,24,24
+121,0,18,42,yes,25,published bound,"Feng-Ma 2004 (n odd, k = 1)","rests on the Feng-Ma n odd, k = 1 case (one restatement)",7,25,24,24,24,24
+122,0,19,42,yes,25,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,6,25,25,25,24,24
+123,0,19,42,yes,25,published bound,"Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,6,25,25,25,25,25
+124,0,20,42,yes,25,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,5,25,25,25,25,25
+125,0,20,43,yes,25,published bound,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,5,25,25,25,25,25
+126,0,21,44,yes,25,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,4,25,25,25,25,25
+127,0,21,44,yes,25,published bound,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,4,25,25,25,25,25
+128,0,22,44,yes,26,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,4,26,26,26,26,26
+128,2,25,43,yes,26,published bound,Feng-Ma 2004,rests on the Feng-Ma range k = 2,1,26,25,25,25,25
+129,0,20,38,yes,26,published bound,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,6,26,26,26,26,26
+129,2,25,43,yes,26,published bound,Feng-Ma 2004,,1,26,25,25,25,25
+129,3,25,43,yes,26,published bound,Feng-Ma 2004,,1,26,25,25,25,25
+130,0,21,38,yes,26,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,5,26,26,26,26,26
+131,0,21,38,yes,27,published bound,"Feng-Ma 2004 (n odd, k = 1)","rests on the Feng-Ma n odd, k = 1 case (one restatement)",6,27,26,26,26,26
+132,0,22,38,yes,26,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,4,26,26,26,26,26
+133,0,22,39,yes,27,published bound,"Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,5,27,27,27,27,27
+134,0,23,39,yes,27,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,4,27,27,27,27,27
+134,2,26,45,yes,27,published bound,Feng-Ma 2004,rests on the Feng-Ma range k = 2,1,27,26,26,26,26
+135,0,23,40,yes,27,published bound,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,4,27,27,27,27,27
+136,0,24,40,yes,27,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,3,27,27,27,27,27
+137,0,21,40,yes,27,published bound,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,6,27,27,27,27,27
+138,0,22,40,yes,28,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,6,28,28,28,27,27
+139,0,18,41,yes,28,published bound,"Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,10,28,28,28,28,28
+140,0,18,41,yes,28,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,10,28,28,28,28,28
+141,0,18,41,yes,29,published bound,"Feng-Ma 2004 (n odd, k = 1)","rests on the Feng-Ma n odd, k = 1 case (one restatement)",11,29,28,28,28,28
+142,0,19,42,yes,28,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,9,28,28,28,28,28
+143,0,19,42,yes,29,published bound,"Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,10,29,29,29,28,28
+144,0,20,42,yes,29,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,9,29,29,29,29,29
+145,0,20,43,yes,29,published bound,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,9,29,29,29,29,29
+145,3,28,49,no (missing construction),29,published bound,Feng-Ma 2004,,1,29,28,28,28,28
+146,0,21,43,yes,29,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,8,29,29,29,29,29
+146,4,28,49,no (missing construction),29,published bound,Feng-Ma 2004,,1,29,28,28,28,28
+147,0,21,43,yes,29,published bound,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,8,29,29,29,29,29
+148,0,22,44,yes,29,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,7,29,29,29,29,29
+149,0,22,44,yes,30,published bound,"Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,8,30,30,30,30,30
+150,0,23,44,yes,30,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,7,30,30,30,30,30
+151,0,23,45,yes,30,published bound,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,7,30,30,30,30,30
+152,0,24,45,yes,30,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,6,30,30,30,30,30
+153,0,18,45,yes,31,published bound,"Feng-Ma 2004 (n odd, k = 1)","rests on the Feng-Ma n odd, k = 1 case (one restatement)",13,31,30,30,30,30
+154,0,18,46,yes,31,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,13,31,31,31,31,31
+154,2,30,52,yes,31,published bound,Feng-Ma 2004,rests on the Feng-Ma range k = 2,1,31,30,30,30,30
+155,0,18,46,yes,31,published bound,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,13,31,31,31,31,31
+155,2,30,53,yes,31,published bound,Feng-Ma 2004,,1,31,30,30,30,30
+155,3,30,53,no (missing construction),31,published bound,Feng-Ma 2004,,1,31,30,30,30,30
+156,0,19,46,yes,31,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,12,31,31,31,31,31
+156,3,30,53,no (missing construction),31,published bound,Feng-Ma 2004,,1,31,30,30,30,30
+157,0,19,47,yes,31,published bound,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,12,31,31,31,31,31
+158,0,19,47,yes,31,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,12,31,31,31,31,31
+159,0,19,47,yes,32,published bound,"Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,13,32,32,32,32,32
+160,0,20,47,yes,32,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,12,32,32,32,32,32
+160,2,31,54,no (missing construction),32,published bound,Feng-Ma 2004,rests on the Feng-Ma range k = 2,1,32,31,31,31,31
+161,0,19,47,yes,32,published bound,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,13,32,32,32,32,32
+161,3,31,55,no (missing construction),32,published bound,Feng-Ma 2004,,1,32,31,31,31,31
+162,0,20,47,yes,32,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,12,32,32,32,32,32
+162,4,31,55,no (missing construction),32,published bound,Feng-Ma 2004,,1,32,31,31,31,31
+163,0,20,49,yes,33,published bound,"Feng-Ma 2004 (n odd, k = 1)","rests on the Feng-Ma n odd, k = 1 case (one restatement)",13,33,32,32,32,32
+163,5,31,55,no (missing construction),32,published bound,Feng-Ma 2004,,1,32,31,31,31,31
+164,0,20,49,yes,33,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,13,33,33,33,32,32
+164,2,32,55,no (missing construction),33,published bound,Feng-Ma 2004,rests on the Feng-Ma range k = 2,1,33,32,32,32,32
+165,0,21,49,yes,33,published bound,"Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,12,33,33,33,33,33
+165,2,32,55,no (missing construction),33,published bound,Feng-Ma 2004,rests on the Feng-Ma range k = 2,1,33,32,32,32,32
+166,0,22,49,yes,33,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,11,33,33,33,33,33
+167,0,23,49,yes,33,published bound,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,10,33,33,33,33,33
+168,0,24,49,yes,33,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,9,33,33,33,33,33
+169,0,20,50,yes,33,published bound,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,13,33,33,33,33,33
+170,0,21,50,yes,34,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,13,34,34,34,34,34
+170,1,33,57,yes,34,published bound,Feng-Ma 2004,rests on the Feng-Ma range k = 2,1,34,33,33,33,33
+170,2,33,57,no (missing construction),34,published bound,Feng-Ma 2004,rests on the Feng-Ma range k = 2,1,34,33,33,33,33
+171,0,21,50,yes,34,published bound,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,13,34,34,34,34,34
+171,2,33,57,no (missing construction),34,published bound,Feng-Ma 2004,,1,34,33,33,33,33
+171,3,33,57,no (missing construction),34,published bound,Feng-Ma 2004,,1,34,33,33,33,33
+172,0,22,50,yes,34,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,12,34,34,34,34,34
+173,0,20,51,yes,35,published bound,"Feng-Ma 2004 (n odd, k = 1)","rests on the Feng-Ma n odd, k = 1 case (one restatement)",15,35,34,34,34,34
+173,1,34,59,no (missing construction),35,published bound,"Feng-Ma 2004 (n odd, k = 1)","rests on the Feng-Ma n odd, k = 1 case (one restatement)",1,35,34,34,34,34
+174,0,21,51,yes,34,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,13,34,34,34,34,34
+174,1,34,59,no (missing construction),35,published bound,"Feng-Ma 2004 (n odd, k = 1)","rests on the Feng-Ma n odd, k = 1 case (one restatement)",1,35,34,34,34,34
+175,0,21,51,yes,35,published bound,"Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,14,35,35,35,35,35
+175,1,34,59,no (missing construction),35,published bound,"Feng-Ma 2004 (n odd, k = 1)","rests on the Feng-Ma n odd, k = 1 case (one restatement)",1,35,34,34,34,34
+176,0,21,51,yes,35,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,14,35,35,35,35,35
+176,2,34,59,no (missing construction),35,published bound,Feng-Ma 2004,rests on the Feng-Ma range k = 2,1,35,34,34,34,34
+177,0,21,52,yes,35,published bound,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,14,35,35,35,35,35
+177,3,34,59,no (missing construction),35,published bound,Feng-Ma 2004,,1,35,34,34,34,34
+178,0,22,52,yes,35,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,13,35,35,35,35,35
+179,0,21,53,yes,35,published bound,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,14,35,35,35,35,35
+180,0,22,53,yes,36,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,14,36,36,36,36,36
+180,1,35,61,no (missing construction),36,published bound,Feng-Ma 2004,rests on the Feng-Ma range k = 2,1,36,35,35,35,35
+180,2,35,61,no (missing construction),36,published bound,Feng-Ma 2004,rests on the Feng-Ma range k = 2,1,36,35,35,35,35
+181,0,22,53,yes,36,published bound,"Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,14,36,36,36,36,36
+181,2,35,61,no (missing construction),36,published bound,Feng-Ma 2004,rests on the Feng-Ma range k = 2,1,36,35,35,35,35
+182,0,23,53,yes,36,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,13,36,36,36,36,36
+183,0,23,54,yes,37,published bound,"Feng-Ma 2004 (n odd, k = 1)","rests on the Feng-Ma n odd, k = 1 case (one restatement)",14,37,36,36,36,36
+183,1,36,61,no (missing construction),37,published bound,"Feng-Ma 2004 (n odd, k = 1)","rests on the Feng-Ma n odd, k = 1 case (one restatement)",1,37,36,36,36,36
+184,0,24,54,yes,36,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,12,36,36,36,36,36
+184,1,36,62,no (missing construction),37,published bound,"Feng-Ma 2004 (n odd, k = 1)","rests on the Feng-Ma n odd, k = 1 case (one restatement)",1,37,36,36,36,36
+185,0,24,54,yes,37,published bound,"Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,13,37,37,37,36,36
+185,1,36,63,no (missing construction),37,published bound,"Feng-Ma 2004 (n odd, k = 1)","rests on the Feng-Ma n odd, k = 1 case (one restatement)",1,37,36,36,36,36
+186,0,25,54,yes,37,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,12,37,37,37,37,37
+186,2,36,63,no (missing construction),37,published bound,Feng-Ma 2004,rests on the Feng-Ma range k = 2,1,37,36,36,36,36
+187,0,25,55,yes,37,published bound,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,12,37,37,37,37,37
+187,3,36,63,no (missing construction),37,published bound,Feng-Ma 2004,,1,37,36,36,36,36
+188,0,26,55,yes,37,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,11,37,37,37,37,37
+188,4,36,63,no (missing construction),37,published bound,Feng-Ma 2004,,1,37,36,36,36,36
+189,0,26,55,yes,37,published bound,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,11,37,37,37,37,37
+190,0,27,55,yes,37,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,10,37,37,37,37,37
+191,0,27,56,yes,38,published bound,"Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,11,38,38,38,38,38
+191,1,37,65,no (missing construction),38,published bound,"Feng-Ma 2004 (n odd, k = 1)","rests on the Feng-Ma n odd, k = 1 case (one restatement)",1,38,37,37,37,37
+192,0,28,56,yes,38,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,10,38,38,38,38,38
+192,2,37,65,no (missing construction),38,published bound,Feng-Ma 2004,rests on the Feng-Ma range k = 2,1,38,37,37,37,37
+193,0,28,57,yes,38,published bound,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,10,38,38,38,38,38
+194,0,29,57,yes,38,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,9,38,38,38,38,38
+195,0,29,57,yes,39,published bound,"Feng-Ma 2004 (n odd, k = 1)","rests on the Feng-Ma n odd, k = 1 case (one restatement)",10,39,38,38,38,38
+195,1,38,65,no (missing construction),39,published bound,"Feng-Ma 2004 (n odd, k = 1)","rests on the Feng-Ma n odd, k = 1 case (one restatement)",1,39,38,38,38,38
+196,0,30,57,yes,39,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,9,39,39,39,39,39
+196,1,38,66,no (missing construction),39,published bound,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1)",,1,39,38,38,38,38
+196,2,38,66,no (missing construction),39,published bound,Feng-Ma 2004,rests on the Feng-Ma range k = 2,1,39,38,38,38,38
+197,0,30,58,yes,39,published bound,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,9,39,39,39,39,39
+197,2,38,67,no (missing construction),39,published bound,Feng-Ma 2004,,1,39,38,38,38,38
+197,3,38,67,no (missing construction),39,published bound,Feng-Ma 2004,,1,39,38,38,38,38
+198,0,31,58,yes,39,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,8,39,39,39,39,39
+198,3,38,67,no (missing construction),39,published bound,Feng-Ma 2004,,1,39,38,38,38,38
+199,0,31,59,yes,39,published bound,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,8,39,39,39,39,39
+200,0,32,59,yes,39,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,7,39,39,39,39,39
+201,0,21,59,yes,40,published bound,"Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,19,40,40,40,39,39
+201,1,39,67,no (missing construction),40,published bound,"Feng-Ma 2004 (n odd, k = 1)","rests on the Feng-Ma n odd, k = 1 case (one restatement)",1,40,39,39,39,39
+202,0,22,59,yes,40,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,18,40,40,40,40,40
+202,2,39,68,no (missing construction),40,published bound,Feng-Ma 2004,rests on the Feng-Ma range k = 2,1,40,39,39,39,39
+203,0,21,60,yes,40,published bound,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,19,40,40,40,40,40
+203,3,39,69,no (missing construction),40,published bound,Feng-Ma 2004,,1,40,39,39,39,39
+204,0,22,60,yes,40,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,18,40,40,40,40,40
+204,4,39,69,no (missing construction),40,published bound,Feng-Ma 2004,,1,40,39,39,39,39
+205,0,22,61,yes,41,published bound,"Feng-Ma 2004 (n odd, k = 1)","rests on the Feng-Ma n odd, k = 1 case (one restatement)",19,41,40,40,40,40
+205,1,40,69,no (missing construction),41,published bound,"Feng-Ma 2004 (n odd, k = 1)","rests on the Feng-Ma n odd, k = 1 case (one restatement)",1,41,40,40,40,40
+206,0,23,61,yes,41,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,18,41,41,41,40,40
+206,1,40,69,no (missing construction),41,published bound,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1)",,1,41,40,40,40,40
+206,2,40,69,no (missing construction),41,published bound,Feng-Ma 2004,rests on the Feng-Ma range k = 2,1,41,40,40,40,40
+207,0,23,61,yes,41,published bound,"Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,18,41,41,41,41,41
+207,2,40,69,no (missing construction),41,published bound,Feng-Ma 2004,rests on the Feng-Ma range k = 2,1,41,40,40,40,40
+208,0,24,62,yes,41,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,17,41,41,41,41,41
+209,0,24,62,yes,41,published bound,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,17,41,41,41,41,41
+210,0,25,62,yes,41,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,16,41,41,41,41,41
+211,0,25,62,yes,41,published bound,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,16,41,41,41,41,41
+212,0,26,63,yes,42,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,16,42,42,42,42,42
+212,1,41,71,no (missing construction),42,published bound,Feng-Ma 2004,rests on the Feng-Ma range k = 2,1,42,41,41,41,41
+212,2,41,71,no (missing construction),42,published bound,Feng-Ma 2004,rests on the Feng-Ma range k = 2,1,42,41,41,41,41
+213,0,26,63,yes,42,published bound,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,16,42,42,42,42,42
+213,2,41,71,no (missing construction),42,published bound,Feng-Ma 2004,,1,42,41,41,41,41
+213,3,41,71,no (missing construction),42,published bound,Feng-Ma 2004,,1,42,41,41,41,41
+214,0,27,63,yes,42,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,15,42,42,42,42,42
+215,0,27,64,yes,43,published bound,"Feng-Ma 2004 (n odd, k = 1)","rests on the Feng-Ma n odd, k = 1 case (one restatement)",16,43,42,42,42,42
+215,1,42,73,no (missing construction),43,published bound,"Feng-Ma 2004 (n odd, k = 1)","rests on the Feng-Ma n odd, k = 1 case (one restatement)",1,43,42,42,42,42
+216,0,28,64,yes,42,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,14,42,42,42,42,42
+216,1,42,73,no (missing construction),43,published bound,"Feng-Ma 2004 (n odd, k = 1)","rests on the Feng-Ma n odd, k = 1 case (one restatement)",1,43,42,42,42,42
+217,0,28,64,yes,43,published bound,"Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,15,43,43,43,43,43
+217,1,42,73,no (missing construction),43,published bound,"Feng-Ma 2004 (n odd, k = 1)","rests on the Feng-Ma n odd, k = 1 case (one restatement)",1,43,42,42,42,42
+218,0,29,65,yes,43,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,14,43,43,43,43,43
+218,2,42,73,no (missing construction),43,published bound,Feng-Ma 2004,rests on the Feng-Ma range k = 2,1,43,42,42,42,42
+219,0,29,65,yes,43,published bound,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,14,43,43,43,43,43
+219,3,42,73,no (missing construction),43,published bound,Feng-Ma 2004,,1,43,42,42,42,42
+220,0,30,65,yes,43,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,13,43,43,43,43,43
+221,0,30,66,yes,43,published bound,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,13,43,43,43,43,43
+222,0,31,66,yes,44,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,13,44,44,44,43,43
+222,1,43,75,no (missing construction),44,published bound,Feng-Ma 2004,rests on the Feng-Ma range k = 2,1,44,43,43,43,43
+222,2,43,75,no (missing construction),44,published bound,Feng-Ma 2004,rests on the Feng-Ma range k = 2,1,44,43,43,43,43
+223,0,31,66,yes,44,published bound,"Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,13,44,44,44,44,44
+223,2,43,75,no (missing construction),44,published bound,Feng-Ma 2004,rests on the Feng-Ma range k = 2,1,44,43,43,43,43
+224,0,32,67,yes,44,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,12,44,44,44,44,44
+225,0,21,67,yes,45,published bound,"Feng-Ma 2004 (n odd, k = 1)","rests on the Feng-Ma n odd, k = 1 case (one restatement)",24,45,44,44,44,44
+225,1,44,75,no (missing construction),45,published bound,"Feng-Ma 2004 (n odd, k = 1)","rests on the Feng-Ma n odd, k = 1 case (one restatement)",1,45,44,44,44,44
+226,0,22,67,yes,44,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,22,44,44,44,44,44
+226,1,44,76,no (missing construction),45,published bound,"Feng-Ma 2004 (n odd, k = 1)","rests on the Feng-Ma n odd, k = 1 case (one restatement)",1,45,44,44,44,44
+227,0,21,67,yes,45,published bound,"Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,24,45,45,45,44,44
+227,1,44,77,no (missing construction),45,published bound,"Feng-Ma 2004 (n odd, k = 1)","rests on the Feng-Ma n odd, k = 1 case (one restatement)",1,45,44,44,44,44
+228,0,22,68,yes,45,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,23,45,45,45,45,45
+228,2,44,77,no (missing construction),45,published bound,Feng-Ma 2004,rests on the Feng-Ma range k = 2,1,45,44,44,44,44
+229,0,21,68,yes,45,published bound,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,24,45,45,45,45,45
+229,3,44,77,no (missing construction),45,published bound,Feng-Ma 2004,,1,45,44,44,44,44
+230,0,22,68,yes,45,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,23,45,45,45,45,45
+230,4,44,77,no (missing construction),45,published bound,Feng-Ma 2004,,1,45,44,44,44,44
+231,0,20,69,yes,45,published bound,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,25,45,45,45,45,45
+232,0,20,69,yes,45,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,25,45,45,45,45,45
+233,0,20,70,yes,46,published bound,"Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,26,46,46,46,46,46
+233,1,45,79,no (missing construction),46,published bound,"Feng-Ma 2004 (n odd, k = 1)","rests on the Feng-Ma n odd, k = 1 case (one restatement)",1,46,45,45,45,45
+234,0,20,70,yes,46,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,26,46,46,46,46,46
+234,2,45,79,no (missing construction),46,published bound,Feng-Ma 2004,rests on the Feng-Ma range k = 2,1,46,45,45,45,45
+235,0,20,70,yes,46,published bound,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,26,46,46,46,46,46
+236,0,20,71,yes,46,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,26,46,46,46,46,46
+237,0,20,71,yes,47,published bound,"Feng-Ma 2004 (n odd, k = 1)","rests on the Feng-Ma n odd, k = 1 case (one restatement)",27,47,46,46,46,46
+237,1,46,79,no (missing construction),47,published bound,"Feng-Ma 2004 (n odd, k = 1)","rests on the Feng-Ma n odd, k = 1 case (one restatement)",1,47,46,46,46,46
+238,0,20,71,yes,47,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,27,47,47,47,47,47
+238,1,46,80,no (missing construction),47,published bound,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1)",,1,47,46,46,46,46
+238,2,46,80,no (missing construction),47,published bound,Feng-Ma 2004,rests on the Feng-Ma range k = 2,1,47,46,46,46,46
+239,0,20,72,yes,47,published bound,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,27,47,47,47,47,47
+239,2,46,81,no (missing construction),47,published bound,Feng-Ma 2004,,1,47,46,46,46,46
+239,3,46,81,no (missing construction),47,published bound,Feng-Ma 2004,,1,47,46,46,46,46
+240,0,20,72,yes,47,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,27,47,47,47,47,47
+240,3,46,81,no (missing construction),47,published bound,Feng-Ma 2004,,1,47,46,46,46,46
+241,0,19,72,yes,47,published bound,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,28,47,47,47,47,47
+242,0,20,73,yes,47,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,27,47,47,47,47,47
+243,0,20,73,yes,48,published bound,"Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,28,48,48,48,47,47
+243,1,47,81,no (missing construction),48,published bound,"Feng-Ma 2004 (n odd, k = 1)","rests on the Feng-Ma n odd, k = 1 case (one restatement)",1,48,47,47,47,47
+244,0,20,73,yes,48,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,28,48,48,48,48,48
+244,2,47,82,no (missing construction),48,published bound,Feng-Ma 2004,rests on the Feng-Ma range k = 2,1,48,47,47,47,47
+245,0,20,73,yes,48,published bound,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,28,48,48,48,48,48
+245,3,47,83,no (missing construction),48,published bound,Feng-Ma 2004,,1,48,47,47,47,47
+246,0,20,74,yes,48,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,28,48,48,48,48,48
+246,4,47,83,no (missing construction),48,published bound,Feng-Ma 2004,,1,48,47,47,47,47
+247,0,20,74,yes,49,published bound,"Feng-Ma 2004 (n odd, k = 1)","rests on the Feng-Ma n odd, k = 1 case (one restatement)",29,49,48,48,48,48
+247,1,48,83,no (missing construction),49,published bound,"Feng-Ma 2004 (n odd, k = 1)","rests on the Feng-Ma n odd, k = 1 case (one restatement)",1,49,48,48,48,48
+248,0,20,75,yes,48,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,28,48,48,48,48,48
+248,1,48,83,no (missing construction),49,published bound,"Feng-Ma 2004 (n odd, k = 1)","rests on the Feng-Ma n odd, k = 1 case (one restatement)",1,49,48,48,48,48
+249,0,20,75,yes,49,published bound,"Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,29,49,49,49,49,49
+250,0,20,75,yes,49,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,29,49,49,49,49,49
+251,0,20,75,yes,49,published bound,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,29,49,49,49,49,49
+252,0,21,75,yes,49,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,28,49,49,49,49,49
+253,0,21,76,yes,49,published bound,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,28,49,49,49,49,49
+254,0,21,76,yes,50,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,29,50,50,50,50,50
+254,1,49,85,no (missing construction),50,published bound,Feng-Ma 2004,rests on the Feng-Ma range k = 2,1,50,49,49,49,49
+254,2,49,85,no (missing construction),50,published bound,Feng-Ma 2004,rests on the Feng-Ma range k = 2,1,50,49,49,49,49
+255,0,21,76,yes,50,published bound,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1); Yuan-Zhu 2026 Theorem A.1",,29,50,50,50,50,50
+255,2,49,85,no (missing construction),50,published bound,Feng-Ma 2004,,1,50,49,49,49,49
+255,3,49,85,no (missing construction),50,published bound,Feng-Ma 2004,,1,50,49,49,49,49
+256,0,22,76,yes,50,published bound,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,28,50,50,50,50,50
