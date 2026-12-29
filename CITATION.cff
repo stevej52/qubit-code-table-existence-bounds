@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use these lists, please cite this record and the paper of Yuan and Zhu."
+title: "Existence bounds above the qubit code table, n up to 256"
+type: dataset
+authors:
+  - family-names: Johnson
+    given-names: Steven Joseph
+version: "1.0.0"
+date-released: "2026-12-29"
+license: CC-BY-4.0
+repository-code: "https://github.com/stevej52/qubit-code-table-existence-bounds"
+abstract: "For every cell (n,k) of the table of best-known qubit stabilizer codes at codetables.de with n up to 256, the largest d for which a finite, exact evaluation of the counting argument of C. Yuan and R. Zhu (arXiv:2611.16447, Section 4) proves that a pure [[n,k,>=d]] code exists. Existence only: no matrices. Main list: 2,091 cells with k >= 1 where the table (as listed on 4 November 2026) gives an explicit construction and the bound proves existence one or two above it; 14,268 further cells above the table's Gilbert-Varshamov entries; 140 k = 0 cells kept apart. The strongest column uses an additional counting step that is not in the paper; its proof is included. An independent check by a second program confirmed every listed cell. The work was done almost entirely by AI systems (Anthropic's Claude, OpenAI's Codex) under the publisher's direction."
+references:
+  - type: article
+    title: "A Theta(n)-Multiplicative Improvement of the Gilbert-Varshamov Bound for Linear and Quantum Codes"
+    authors:
+      - family-names: Yuan
+        given-names: Chen
+      - family-names: Zhu
+        given-names: Ruiqi
+    year: 2026
+    identifiers:
+      - type: other
+        value: "arXiv:2611.16447"
+keywords:
+  - quantum error correction
+  - stabilizer codes
+  - Gilbert-Varshamov bound
+  - code tables
+  - existence bounds

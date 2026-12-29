@@ -1,0 +1,26 @@
+sample_group,n,k,live_lower,live_upper,copy_lower,copy_upper,copy_lists_construction,live_matches_copy,live_page_last_modified,live_page_says_missing_construction,proven_d
++2,104,39,11,22,11,22,yes,yes,2006-04-03,no,13
++2,112,41,12,24,12,24,yes,yes,2006-04-03,no,14
++2,113,42,12,24,12,24,yes,yes,2006-04-03,no,14
++2,116,40,13,26,13,26,yes,yes,2006-04-03,no,15
++2,124,42,14,28,14,28,yes,yes,2006-04-03,no,16
++1,99,14,16,29,16,29,yes,yes,2006-04-03,no,17
++1,99,44,10,18,10,18,yes,yes,2006-04-03,no,11
++1,113,40,13,25,13,25,yes,yes,2006-04-03,no,14
++1,127,10,23,39,23,39,no,yes,,yes,24
++1,149,40,20,36,20,36,no,yes,,yes,21
++1,139,58,14,27,14,27,yes,yes,2009-02-08,no,15
++1,189,58,23,43,23,43,no,yes,,yes,24
++1,186,104,13,25,13,25,no,yes,,yes,14
++1,195,38,29,52,29,52,no,yes,,yes,30
++1,222,151,10,20,10,20,no,yes,,yes,11
+k=0,250,0,20,75,20,75,yes,yes,2019-05-16,no,49
+k=0,256,0,22,76,22,76,yes,yes,2019-05-16,no,50
+k=0,200,0,32,59,32,59,yes,yes,2022-08-08,no,39
+k=0,150,0,23,44,23,44,yes,yes,2022-08-08,no,30
+k=0,117,0,21,40,21,40,yes,yes,2020-09-06,no,24
+missing construction,145,35,20,37,20,37,no,yes,,yes,21
+missing construction,235,122,18,35,18,35,no,yes,,yes,19
+missing construction,215,5,41,73,41,73,no,yes,,yes,41
+missing construction,161,3,31,55,31,55,no,yes,,yes,31
+missing construction,230,1,45,77,45,77,no,yes,,yes,45
