@@ -1829,7 +1829,7 @@ n,k,gv_d,kkks30_d,fm_d,fm_k1_d,jx_d,yz_a1_d,best_published_d,best_published_by,b
 59,58,1,1,,,1,1,1,,,1,1,1
 59,59,1,1,,,,,1,,,1,1,1
 60,0,13,,13,,11,13,13,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,13,13,13
-60,1,12,12,13,13,11,12,13,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1)",,12,12,13
+60,1,12,12,13,13,11,12,13,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1)","rests on the Feng-Ma range k = 2 or its n odd, k = 1 case (either suffices)",12,12,13
 60,2,12,12,13,,11,12,13,Feng-Ma 2004,rests on the Feng-Ma range k = 2,12,12,13
 60,3,12,12,12,,10,12,12,KKKS 2006 Lemma 30; Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,12,12,12
 60,4,12,12,12,,10,12,12,KKKS 2006 Lemma 30; Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,12,12,12
@@ -2484,7 +2484,7 @@ n,k,gv_d,kkks30_d,fm_d,fm_k1_d,jx_d,yz_a1_d,best_published_d,best_published_by,b
 69,68,1,1,,,1,1,1,,,1,1,1
 69,69,1,1,,,,,1,,,1,1,1
 70,0,15,,15,,13,15,15,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,15,15,15
-70,1,14,14,15,15,13,14,15,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1)",,14,14,15
+70,1,14,14,15,15,13,14,15,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1)","rests on the Feng-Ma range k = 2 or its n odd, k = 1 case (either suffices)",14,14,15
 70,2,14,14,15,,12,14,15,Feng-Ma 2004,rests on the Feng-Ma range k = 2,14,14,15
 70,3,14,14,14,,12,14,14,KKKS 2006 Lemma 30; Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,14,14,14
 70,4,13,13,14,,12,13,14,Feng-Ma 2004,,14,14,14
@@ -6327,7 +6327,7 @@ n,k,gv_d,kkks30_d,fm_d,fm_k1_d,jx_d,yz_a1_d,best_published_d,best_published_by,b
 111,110,1,1,,,1,1,1,,,1,1,1
 111,111,1,1,,,,,1,,,1,1,1
 112,0,23,,23,,21,23,23,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,23,23,23
-112,1,22,22,23,23,21,22,23,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1)",,22,22,23
+112,1,22,22,23,23,21,22,23,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1)","rests on the Feng-Ma range k = 2 or its n odd, k = 1 case (either suffices)",22,22,23
 112,2,22,22,23,,20,22,23,Feng-Ma 2004,rests on the Feng-Ma range k = 2,22,22,23
 112,3,22,22,22,,20,22,22,KKKS 2006 Lemma 30; Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,22,22,22
 112,4,22,22,22,,20,22,22,KKKS 2006 Lemma 30; Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,22,22,22
@@ -7502,7 +7502,7 @@ n,k,gv_d,kkks30_d,fm_d,fm_k1_d,jx_d,yz_a1_d,best_published_d,best_published_by,b
 121,120,1,1,,,1,1,1,,,1,1,1
 121,121,1,1,,,,,1,,,1,1,1
 122,0,25,,25,,23,25,25,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,24,24,25
-122,1,24,24,25,25,22,24,25,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1)",,24,24,25
+122,1,24,24,25,25,22,24,25,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1)","rests on the Feng-Ma range k = 2 or its n odd, k = 1 case (either suffices)",24,24,25
 122,2,24,24,25,,22,24,25,Feng-Ma 2004,rests on the Feng-Ma range k = 2,24,24,25
 122,3,24,24,24,,22,24,24,KKKS 2006 Lemma 30; Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,24,24,24
 122,4,23,23,24,,22,23,24,Feng-Ma 2004,,24,24,24
@@ -11934,7 +11934,7 @@ n,k,gv_d,kkks30_d,fm_d,fm_k1_d,jx_d,yz_a1_d,best_published_d,best_published_by,b
 153,152,1,1,,,1,1,1,,,1,1,1
 153,153,1,1,,,,,1,,,1,1,1
 154,0,31,,31,,29,31,31,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,31,31,31
-154,1,30,30,31,31,28,30,31,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1)",,30,30,31
+154,1,30,30,31,31,28,30,31,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1)","rests on the Feng-Ma range k = 2 or its n odd, k = 1 case (either suffices)",30,30,31
 154,2,30,30,31,,28,30,31,Feng-Ma 2004,rests on the Feng-Ma range k = 2,30,30,31
 154,3,30,30,30,,28,30,30,KKKS 2006 Lemma 30; Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,30,30,30
 154,4,30,30,30,,28,30,30,KKKS 2006 Lemma 30; Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,30,30,30
@@ -13529,7 +13529,7 @@ n,k,gv_d,kkks30_d,fm_d,fm_k1_d,jx_d,yz_a1_d,best_published_d,best_published_by,b
 163,162,1,1,,,1,1,1,,,1,1,1
 163,163,1,1,,,,,1,,,1,1,1
 164,0,33,,33,,31,33,33,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,32,32,33
-164,1,32,32,33,33,30,32,33,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1)",,32,32,33
+164,1,32,32,33,33,30,32,33,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1)","rests on the Feng-Ma range k = 2 or its n odd, k = 1 case (either suffices)",32,32,33
 164,2,32,32,33,,30,32,33,Feng-Ma 2004,rests on the Feng-Ma range k = 2,32,32,33
 164,3,32,32,32,,30,32,32,KKKS 2006 Lemma 30; Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,32,32,32
 164,4,31,31,32,,29,31,32,Feng-Ma 2004,,32,32,32
@@ -19305,7 +19305,7 @@ n,k,gv_d,kkks30_d,fm_d,fm_k1_d,jx_d,yz_a1_d,best_published_d,best_published_by,b
 195,194,1,1,,,1,1,1,,,1,1,1
 195,195,1,1,,,,,1,,,1,1,1
 196,0,39,,39,,37,39,39,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,39,39,39
-196,1,38,38,39,39,36,38,39,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1)",,38,38,39
+196,1,38,38,39,39,36,38,39,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1)","rests on the Feng-Ma range k = 2 or its n odd, k = 1 case (either suffices)",38,38,39
 196,2,38,38,39,,36,38,39,Feng-Ma 2004,rests on the Feng-Ma range k = 2,38,38,39
 196,3,38,38,38,,36,38,38,KKKS 2006 Lemma 30; Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,38,38,38
 196,4,38,38,38,,35,38,38,KKKS 2006 Lemma 30; Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,38,38,38
@@ -21320,7 +21320,7 @@ n,k,gv_d,kkks30_d,fm_d,fm_k1_d,jx_d,yz_a1_d,best_published_d,best_published_by,b
 205,204,1,1,,,1,1,1,,,1,1,1
 205,205,1,1,,,,,1,,,1,1,1
 206,0,41,,41,,39,41,41,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,40,40,41
-206,1,40,40,41,41,38,40,41,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1)",,40,40,41
+206,1,40,40,41,41,38,40,41,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1)","rests on the Feng-Ma range k = 2 or its n odd, k = 1 case (either suffices)",40,40,41
 206,2,40,40,41,,38,40,41,Feng-Ma 2004,rests on the Feng-Ma range k = 2,40,40,41
 206,3,40,40,40,,38,40,40,KKKS 2006 Lemma 30; Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,40,40,40
 206,4,39,39,40,,37,39,40,Feng-Ma 2004,,40,40,40
@@ -28440,7 +28440,7 @@ n,k,gv_d,kkks30_d,fm_d,fm_k1_d,jx_d,yz_a1_d,best_published_d,best_published_by,b
 237,236,1,1,,,1,1,1,,,1,1,1
 237,237,1,1,,,,,1,,,1,1,1
 238,0,47,,47,,45,47,47,Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,47,47,47
-238,1,46,46,47,47,44,46,47,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1)",,46,46,47
+238,1,46,46,47,47,44,46,47,"Feng-Ma 2004; Feng-Ma 2004 (n odd, k = 1)","rests on the Feng-Ma range k = 2 or its n odd, k = 1 case (either suffices)",46,46,47
 238,2,46,46,47,,44,46,47,Feng-Ma 2004,rests on the Feng-Ma range k = 2,46,46,47
 238,3,46,46,46,,44,46,46,KKKS 2006 Lemma 30; Feng-Ma 2004; Yuan-Zhu 2026 Theorem A.1,,46,46,46
 238,4,45,46,46,,43,45,46,KKKS 2006 Lemma 30; Feng-Ma 2004,,46,46,46

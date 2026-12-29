@@ -98,11 +98,14 @@ def published_at(n, k):
     names = '; '.join(nm for b, nm in PUB_NAMES if vals[b] == top_) if top_ >= 2 else ''
     strict = max([vals[b] for b in use if b != 'fm' and vals[b] is not None] + [vals['fm3'] or 1, 1])
     no_k1 = max([vals[b] for b in use if b != 'fm_k1' and vals[b] is not None] + [1])
+    neither = max([vals[b] for b in use if b not in ('fm', 'fm_k1') and vals[b] is not None] + [vals['fm3'] or 1, 1])
     flags = []
     if strict < top_:
         flags.append('rests on the Feng-Ma range k = 2')
     if no_k1 < top_:
         flags.append('rests on the Feng-Ma n odd, k = 1 case (one restatement)')
+    if neither < top_ and not flags:
+        flags.append('rests on the Feng-Ma range k = 2 or its n odd, k = 1 case (either suffices)')
     return top_, names, '; '.join(flags), vals
 
 
@@ -149,8 +152,11 @@ def published_all_check(path):
         names = '; '.join(nm for b, nm in PUB_NAMES if vals[b] == top_) if top_ >= 2 else ''
         strict = max([vals[b] for b in cols if b != 'fm' and vals[b] is not None] + [vals['fm3'] or 1, 1])
         no_k1 = max([vals[b] for b in cols if b != 'fm_k1' and vals[b] is not None] + [1])
+        neither = max([vals[b] for b in cols if b not in ('fm', 'fm_k1') and vals[b] is not None] + [vals['fm3'] or 1, 1])
         flag = '; '.join(([] if strict >= top_ else ['rests on the Feng-Ma range k = 2']) +
                          ([] if no_k1 >= top_ else ['rests on the Feng-Ma n odd, k = 1 case (one restatement)']))
+        if neither < top_ and not flag:
+            flag = 'rests on the Feng-Ma range k = 2 or its n odd, k = 1 case (either suffices)'
         best = max(top_, int(r['gv_d']), int(r['yz_modeA_d']), int(r['yz_tight_d']))
         if (str(top_), names, flag, str(best)) != (r['best_published_d'], r['best_published_by'], r['best_published_flag'], r['proven_d']):
             bad += 1

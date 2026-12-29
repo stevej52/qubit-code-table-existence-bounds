@@ -37,7 +37,8 @@ on the paper alone:**
    be attributed to Yuan and Zhu alone.**
 
 **Published bounds come first.** Feng and Ma's 2004 finite bound, carried to fewer logical qubits and to one more
-qubit, raises **5,715 cells with `k >= 1`** of the 4 November table copy, each by 1, and Yuan and Zhu's own earlier
+qubit, raises **5,715 cells with `k >= 1`** of the 4 November table copy, each by 1 (5,656 if Feng-Ma's range is read
+as `k >= 3` and its `n` odd, `k = 1` case is left out), and Yuan and Zhu's own earlier
 Theorem A.1 raises all **140 cells with `k = 0`** from `n = 117` to 256 (by 2 to 29). At **3,509 cells** where our
 bounds raise the table (414 above an explicit construction, 3,095 above a GV entry), Feng-Ma already gives our value.
 Those cells are credited to Feng and Ma and are not counted as ours. They are in
@@ -58,7 +59,8 @@ evaluated here.**
 - The proven `d` is 1 above the table's lower bound at 1,556 cells and **2 above at 121 cells**, never more. It is 1
   above the best published bound at 1,673 cells and 2 above at 4. At 118 of the 121 cells with a raise of 2, Feng-Ma
   raises the table by 1, so we are 1 above Feng-Ma there.
-- Mode A alone gives the listed `d` at 1,321 cells; the tight column adds 356.
+- Mode A alone puts 1,321 of the cells on the list; its value is the listed `d` at 1,318 of them, and at `[[252,119]]`,
+  `[[253,110]]` and `[[253,120]]` the tight column is one higher still. The tight column adds 356 cells.
 - `n` runs from 79 to 256, and the proven `d` from 5 to 32.
 - At 1,544 of the 1,677 cells the table's lower bound equals the plain Gilbert-Varshamov value `gv_d`; at the other 133
   it is above it.
@@ -106,7 +108,8 @@ evaluated here.**
     carried down, by Feng-Ma). At all 140 our plain GV value equals Theorem A.1. At 13 of them Feng-Ma's `n` odd,
     `k = 1` case, carried down, gives 1 more (flagged). **We claim none of these cells**;
   - **87 cells with `k >= 1`** raised by 1 by Feng-Ma that our bounds do not raise (8 above an explicit construction,
-    79 above a GV entry). Of these, 30 rest on the range `k = 2`, and 21 on the `n` odd, `k = 1` case.
+    79 above a GV entry). Of these, 30 rest on the range `k = 2`, 21 on the `n` odd, `k = 1` case, and 3
+    (`[[196,1]]`, `[[206,1]]`, `[[238,1]]`) on one or the other (either suffices).
 - [`data/all-cells-proven-d.csv`](data/all-cells-proven-d.csv): every value at all 33,152 cells, with no table values,
   for anyone who wants to compare with another copy of the table.
 - [`data/live-check-2026-12-29.csv`](data/live-check-2026-12-29.csv): the 25 cells opened live (below). Its column
@@ -134,7 +137,7 @@ Theorem 6:
 - **The range of Feng-Ma.** Yuan and Zhu, arXiv:2611.16447, Lemma 2.6, state Feng-Ma's range as `k >= 3`; the other
   restatements give `k >= 2`. We use the wider range to decide what is beyond published bounds, which can only shorten
   our list. Cells whose published value rests on `k = 2` are flagged in `best_published_flag`. So are cells that rest
-  on the `n` odd, `k = 1` case.
+  on the `n` odd, `k = 1` case, and cells that rest on one or the other of the two (either suffices).
 - **The table's GV entries.** At all 15,011 cells that the table copy marks "missing construction", its lower bound
   equals KKKS Lemma 30 exactly. We observed this in the data; the table does not cite it.
 - **Left out: KKKS Lemma 31** (an `F_4`-linear version). Read with `k >= 1`, its statement gives `[[3,1,2]]`
@@ -198,7 +201,7 @@ against the table alone (16,359 cells with `k >= 1`). Our three columns have not
 | `raise_over_table` | `proven_d - table_lower` |
 | `kkks30_d`, `fm_d`, `fm_k1_d`, `jx_d`, `yz_a1_d` | the published bounds above, carried (blank where a bound gives nothing at or near the cell) |
 | `best_published_d`, `best_published_by` | their largest value and the bounds that attain it |
-| `best_published_flag` | set when that value rests on the Feng-Ma range `k = 2` or on its `n` odd, `k = 1` case |
+| `best_published_flag` | set when that value rests on the Feng-Ma range `k = 2`, on its `n` odd, `k = 1` case, or on one or the other of the two (either suffices) |
 | `raise_over_best_published` | `proven_d - best_published_d` |
 | `modeA_beyond_published` | `yes` if mode A alone is above both the table and every published bound |
 | `gv_d` | plain union bound for a uniformly random isotropic space (see above) |
@@ -341,7 +344,7 @@ almost entirely by AI systems:
   additional character-sum count for the case `c != 0`, were made by **OpenAI's Codex**;
 - the following were made by **Anthropic's Claude** (Opus 5.5): the independent exact program `yz_bound.py`, the
   step-by-step check of the argument and of the additional count, the tight version, `engine.py`, the whole-table
-  run, the controls and the live check;
+  run, the controls and the 25-page live check;
 - the evaluation of the published bounds (`programs/published.py`) was made by two independent **Claude Opus 5.5**
   helpers, a reviewer and a literature search;
 - this release, including its text and the merging of the published bounds, was assembled by **Claude Opus 5.5**;

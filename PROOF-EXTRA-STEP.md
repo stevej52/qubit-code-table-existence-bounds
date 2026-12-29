@@ -49,10 +49,10 @@ There are `2^t - 2` such subsets, so
 
 ## How it is used
 
-**Range of `t`.** A product below with any exponent `<= 0` is taken as 0. Equivalently, only `t <= 2(k+1)+1` is
-summed: a minimal dependent set in the `2(k+1)`-dimensional space `C^perp/C` has at most `2(k+1)+1` members. (The
-programs do this: `lemma47_exact` returns 0 when an exponent is `<= 0`, and the independent check stops at
-`t <= 2(k+1)+1`.)
+**Range of `t`.** A minimal dependent set in the `2(k+1)`-dimensional space `C^perp/C` has at most `2(k+1)+1`
+members, so only `t <= 2(k+1)+1` can occur; the independent check sums exactly these. The programs here instead
+take a product with an exponent `<= 0` as 0, which removes every `t >= 2k+5` and keeps one extra term, `t = 2k+4`,
+whose event has probability 0. Keeping it only makes `U` larger.
 
 In the case `c != 0` the probability that a given eligible tuple is a witness is at most
 `Pr[c in C] * (conditional Lemma 4.7 product in the quotient c^perp/<c>)`, i.e.

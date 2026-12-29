@@ -17,7 +17,8 @@ The four lists (k = number of logical qubits; "ours" = the larger of yz_modeA_d 
                                            our d (credited to that bound)
   published-bounds-table-does-not-show.csv every other cell where a published bound is above the table (k = 0 included)
 It recomputes the columns of each list from ALL and TABLE alone and compares them. The columns best_known_d,
-best_known_kind and raise_over_best_known come from the code-factory map (edition 2) and are not recomputed here.
+best_known_kind and raise_over_best_known come from the project's map
+(stevej52/qubit-stabilizer-code-map, edition 2) and are not recomputed here.
 It also checks that no value exceeds the table's upper bound, that the table's lower bound equals the KKKS Lemma 30
 value at every cell the table marks "missing construction", and the controls where lower = upper.
 Usage:  python -I -B compare_table.py ALL TABLE DATA"""
